@@ -1,0 +1,11 @@
+{
+  "name": "CivicSense – AI-Powered Smart Pothole Detection and Road Monitoring System",
+  "description": "Smarter Roads. Safer Cities. End-to-end edge AI road defect detection pipeline, GPS tracking along Vijayawada AP corridors, cloud ingestion, real-time GIS dashboard, and municipal verification workflow.",
+  "requestFramePermissions": [
+    "camera",
+    "geolocation"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

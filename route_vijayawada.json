@@ -1,0 +1,106 @@
+{
+  "routeName": "Vijayawada Smart Corridor: Prakasam Barrage to Benz Circle & Auto Nagar",
+  "city": "Vijayawada",
+  "state": "Andhra Pradesh",
+  "country": "India",
+  "totalLengthKm": 8.4,
+  "defaultSpeedKmph": 35,
+  "waypoints": [
+    {
+      "step": 1,
+      "lat": 16.506200,
+      "lng": 80.605300,
+      "streetName": "Prakasam Barrage Approach Road",
+      "speedKmph": 25,
+      "landmark": "Krishna River Barrage Viewpoint"
+    },
+    {
+      "step": 2,
+      "lat": 16.507400,
+      "lng": 80.612000,
+      "streetName": "Canal Road (near Durga Ghat)",
+      "speedKmph": 30,
+      "landmark": "Durga Ghat Junction"
+    },
+    {
+      "step": 3,
+      "lat": 16.508500,
+      "lng": 80.620000,
+      "streetName": "Bandar Road (M.G. Road) West",
+      "speedKmph": 35,
+      "landmark": "Victoria Jubilee Regional Museum"
+    },
+    {
+      "step": 4,
+      "lat": 16.509800,
+      "lng": 80.631500,
+      "streetName": "Bandar Road - Governorpet",
+      "speedKmph": 30,
+      "landmark": "Trendset Mall / Sub-Collector Office"
+    },
+    {
+      "step": 5,
+      "lat": 16.507000,
+      "lng": 80.639000,
+      "streetName": "Bandar Road - Labbipet",
+      "speedKmph": 35,
+      "landmark": "Pinnamaneni Polyclinic Road Cross"
+    },
+    {
+      "step": 6,
+      "lat": 16.502800,
+      "lng": 80.643200,
+      "streetName": "Bandar Road - DV Manor Junction",
+      "speedKmph": 40,
+      "landmark": "Hotel DV Manor"
+    },
+    {
+      "step": 7,
+      "lat": 16.500200,
+      "lng": 80.647500,
+      "streetName": "Benz Circle (NH16 / Bandar Road Intersection)",
+      "speedKmph": 25,
+      "landmark": "Benz Circle Flyover & Traffic Hub"
+    },
+    {
+      "step": 8,
+      "lat": 16.503000,
+      "lng": 80.653000,
+      "streetName": "Patamata Main Road",
+      "speedKmph": 35,
+      "landmark": "Patamata Rythu Bazaar"
+    },
+    {
+      "step": 9,
+      "lat": 16.506000,
+      "lng": 80.658000,
+      "streetName": "NH16 Service Road - Gunadala",
+      "speedKmph": 45,
+      "landmark": "Dr. YSR University of Health Sciences"
+    },
+    {
+      "step": 10,
+      "lat": 16.520400,
+      "lng": 80.669800,
+      "streetName": "Ramavarappadu Ring",
+      "speedKmph": 40,
+      "landmark": "Ramavarappadu Metro & Junction"
+    },
+    {
+      "step": 11,
+      "lat": 16.508000,
+      "lng": 80.675000,
+      "streetName": "Mahanadu Road",
+      "speedKmph": 35,
+      "landmark": "Mahanadu IT SEZ Cross"
+    },
+    {
+      "step": 12,
+      "lat": 16.495000,
+      "lng": 80.682000,
+      "streetName": "Auto Nagar 100ft Road",
+      "speedKmph": 30,
+      "landmark": "Auto Nagar Industrial Terminal"
+    }
+  ]
+}
